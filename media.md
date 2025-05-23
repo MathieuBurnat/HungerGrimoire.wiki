@@ -31,6 +31,11 @@ Content of the HungerGrimoire Project
 
 ![palettes de couleurs](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/palettes/Palette.png)
 
+- #F1BA88
+- #E9F5BE
+- #81E7AF
+- #03A791
+
 ## Police d'écriture 
 
 **Titre**: *Megrim*
