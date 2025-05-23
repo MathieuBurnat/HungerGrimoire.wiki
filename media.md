@@ -17,6 +17,8 @@ Content of the HungerGrimoire Project
 - [Lien](https://www.figma.com/design/OtwjVG1vJb7AtdsqLTaaTe/Pied-de-page?node-id=0-1&p=f&t=mRWlHekfE8rMJs1Q-0)
 
 ### Page erreur 404
+![maquette erreur 404](HungerGrimoire/media/maquettes/404.png)
+
 - [Lien](https://www.figma.com/design/VKL0qFP4jZyjuHhk1JtijZ/Page-404?node-id=0-1&p=f&t=gyzfXhcjbaM6kTXq-0)
 
 ## Palettes de couleurs
