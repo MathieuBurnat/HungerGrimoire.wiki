@@ -13,9 +13,9 @@
 
 ### Page d'accueil
 
-![maquette recette](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/maquette/accueil.png)
+![page d'accueil](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/maquette/accueil.png)
 
-![maquette recette](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/maquette/accueil-used.png)
+![page d'accueil](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/maquette/accueil-used.png)
 
 
 ### Menu
@@ -54,3 +54,22 @@
 - **Titre**: *Megrim*
 - **Textes**: *Inria Sans*
 - **Textes Ingrédients**: *Poppins*
+
+## Mascotte - Sorciers
+
+### Sorcier vert clair
+
+![sorcier vert clair](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/wizard/wizard_lightgreen.png)
+
+### Sorcier vert foncé
+
+![sorcier vert foncé](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/wizard/wizard_darkgreen.png)
+
+### Sorcier orange
+
+![sorcier orange](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/wizard/wizard_orange.png)
+
+### Sorcier vert clair
+
+![sorcier jaune](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/wizard/wizard_yellow.png)
+
