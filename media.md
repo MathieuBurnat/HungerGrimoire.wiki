@@ -18,7 +18,8 @@ https://www.figma.com/design/OtwjVG1vJb7AtdsqLTaaTe/Pied-de-page?node-id=0-1&p=f
 ### Page erreur 404
 https://www.figma.com/design/VKL0qFP4jZyjuHhk1JtijZ/Page-404?node-id=0-1&p=f&t=gyzfXhcjbaM6kTXq-0
 
-
 ## Palettes de couleurs
+
+
 
 ## Police d'écriture 
