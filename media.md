@@ -10,6 +10,7 @@ https://www.figma.com/board/lPH0KHyKfOqo3xb5lgvGm8/The-Hunger-Grimoir?node-id=0-
 ## Maquettes
 
 ### Page de recette
+- 
 [Lien](https://www.figma.com/proto/Uk4Nyp0Rl3Oy6tn4TqMftr/Cooking-Recipe-t5--cc--Community-?node-id=0-1&t=mlf5NHUsGzo0onUB-1)
 
 ### Pied de page
