@@ -5,7 +5,7 @@ Content of the HungerGrimoire Project
 
 ## Moodboard
 
-https://www.figma.com/board/lPH0KHyKfOqo3xb5lgvGm8/The-Hunger-Grimoir?node-id=0-1&t=W1npDTg0UMKYMhYK-1
+- [Lien](https://www.figma.com/board/lPH0KHyKfOqo3xb5lgvGm8/The-Hunger-Grimoir?node-id=0-1&t=W1npDTg0UMKYMhYK-1)
 
 ## Maquettes
 
