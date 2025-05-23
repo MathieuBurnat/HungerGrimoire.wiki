@@ -1,6 +1,5 @@
 # Bienvenue dans le Hunger Grimoire Wiki!
 
-## Contenu
 
 
 ## Moodboard
