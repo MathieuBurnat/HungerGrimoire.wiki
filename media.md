@@ -17,6 +17,8 @@ Content of the HungerGrimoire Project
 
 ### Pied de page
 
+![maquette du pied de page](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/maquette/pieddepage.png)
+
 - [Lien](https://www.figma.com/design/OtwjVG1vJb7AtdsqLTaaTe/Pied-de-page?node-id=0-1&p=f&t=mRWlHekfE8rMJs1Q-0)
 
 ### Page erreur 404
