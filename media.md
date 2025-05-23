@@ -18,7 +18,7 @@ Content of the HungerGrimoire Project
 
 ### Page erreur 404
 
-![maquette erreur 404](HungerGrimoire/media/maquette/404.png)
+![maquette erreur 404](https://github.com/HungerGrimoire/media/maquette/404.png)
 
 - [Lien](https://www.figma.com/design/VKL0qFP4jZyjuHhk1JtijZ/Page-404?node-id=0-1&p=f&t=gyzfXhcjbaM6kTXq-0)
 
