@@ -73,3 +73,6 @@
 
 ![sorcier jaune](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/wizard/wizard_yellow.png)
 
+### Sorcier blanc triste pour Erreur 404
+
+![sorcier triste](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/wizard/sad-404.png)
