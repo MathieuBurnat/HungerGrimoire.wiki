@@ -1,4 +1,4 @@
-Content of the HungerGrimoire Project
+# Bienvenue dans le Hunger Grimoire Wiki!
 
 ## Contenu
 
