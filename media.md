@@ -69,7 +69,7 @@
 
 ![sorcier orange](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/wizard/wizard_orange.png)
 
-### Sorcier vert clair
+### Sorcier jaune
 
 ![sorcier jaune](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/wizard/wizard_yellow.png)
 
