@@ -51,4 +51,6 @@
 
 ## Police d'écriture 
 
-**Titre**: *Megrim*
+- **Titre**: *Megrim*
+- **Textes**: *Inria Sans*
+- **Textes Ingrédients**: *Poppins*
