@@ -1,4 +1,4 @@
-Content of the HungerGrimoire Project
+![logo](https://github.com/MathieuBurnat/HungerGrimoire/tree/main/media/maquette/404.png)Content of the HungerGrimoire Project
 
 ## Contenu
 
