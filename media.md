@@ -11,6 +11,17 @@ Content of the HungerGrimoire Project
 
 ## Maquettes
 
+### Page d'accueil
+
+![maquette recette](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/maquette/accueil.png)
+
+![maquette recette](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/maquette/accueil-used.png)
+
+
+### Menu
+
+![maquette recette](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/maquette/menu.png)
+
 ### Page de recette
 
 ![maquette recette](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/maquette/maquette_recette.png)
