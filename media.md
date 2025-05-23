@@ -29,7 +29,7 @@ Content of the HungerGrimoire Project
 
 ## Palettes de couleurs
 
-
+![palettes de couleurs](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/palettes/Palette.png)
 
 ## Police d'écriture 
 
