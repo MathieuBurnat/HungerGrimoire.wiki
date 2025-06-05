@@ -25,7 +25,13 @@
 
 ### Page de recette
 
-![maquette recette](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/maquette/recettev2.png)
+![maquette recette](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/maquette/recette.png)
+
+- [Lien](https://www.figma.com/proto/Uk4Nyp0Rl3Oy6tn4TqMftr/Cooking-Recipe-t5--cc--Community-?node-id=0-1&t=mlf5NHUsGzo0onUB-1)
+
+### Cartes recette
+
+![maquette cartes recette](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/maquette/carte-recette.png)
 
 - [Lien](https://www.figma.com/proto/Uk4Nyp0Rl3Oy6tn4TqMftr/Cooking-Recipe-t5--cc--Community-?node-id=0-1&t=mlf5NHUsGzo0onUB-1)
 
