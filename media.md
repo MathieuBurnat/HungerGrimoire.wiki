@@ -1,7 +1,3 @@
-# Bienvenue dans le Hunger Grimoire Wiki!
-
-![Logo HungerGrimoire Wiki](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/logo/logo-wiki.png)
-
 ## Moodboard
 
 ![Moodboard](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/moodboard/moodboard.png)
