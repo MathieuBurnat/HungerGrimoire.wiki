@@ -1,6 +1,6 @@
 # Bienvenue dans la page Media!
 
-![Image bienvenue dans la page média](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/blob/main/media/logo/logo-wiki-media.png)
+![Image bienvenue dans la page média](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/logo/logo-wiki-media.png)
 
 ### ici vous trouverez toutes les maquettes, logos et images utilisées dans ce projet :
 
