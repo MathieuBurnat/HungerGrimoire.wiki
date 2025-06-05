@@ -2,3 +2,6 @@
 
 ![Logo HungerGrimoire Wiki](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/logo/logo-wiki.png)
 
+## Page Media :
+
+[media](https://github.com/MathieuBurnat/HungerGrimoire/wiki/media)
