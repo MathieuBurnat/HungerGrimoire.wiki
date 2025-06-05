@@ -1,3 +1,7 @@
+# Bienvenue dans la page Media!
+
+ici vous trouverez toutes les maquettes, logos et images utilisées dans ce projet :
+
 ## Moodboard
 
 ![Moodboard](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/moodboard/moodboard.png)
