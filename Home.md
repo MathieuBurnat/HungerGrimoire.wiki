@@ -4,4 +4,8 @@
 
 ## Page Media
 
-[Media](https://github.com/MathieuBurnat/HungerGrimoire/wiki/media)
+- [Media](https://github.com/MathieuBurnat/HungerGrimoire/wiki/media)
+
+## Page Code
+
+- [Code](https://github.com/MathieuBurnat/HungerGrimoire/wiki/Code)
