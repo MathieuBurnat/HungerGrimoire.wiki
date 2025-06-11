@@ -3,7 +3,7 @@
 ![Image bienvenue dans la page code](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/logo/logo-wiki-code.png)
 
 ## Avant de commencer très important !!! 
-Faire ```npm install react-router-dom``` pour installer la dépendance qui permet d'utiliser le `router`.
+Faire ```npm install react-router-dom``` pour installer la dépendance qui permet d'utiliser le route.
 
 ## Code pour l'index.js
 ```js
@@ -65,3 +65,31 @@ Puis la syntaxe pour que le lien renvoie vers quelque chose on fait :
 <Link to="/page2">Page 2</Link>
 ```
 Donc le "to" sert a renvoyer vers un chemin qui part donc par rapport au lien web.
+
+## Passer une variable parent -> child component
+ parent component
+```jsx
+function HelloCard() {
+   const myvar = 'Hello World'
+   return (
+      <>
+         <HelloInput myvar={myvar}/>
+      </>
+   );
+}
+
+export default HelloCard;
+```
+ child component
+```jsx
+function HelloOutput({ myvar }) {
+   return (
+      <>
+         <p>{myvar}</p>
+      </>
+   );
+}
+
+export default HelloOutput;
+```
+
