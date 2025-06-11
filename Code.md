@@ -54,3 +54,14 @@ const App = () => {
 export default App;
 ```
 Pour ce code il permet donc de change de chemin entre les page et pour cela on utilise ```react-router-dom```
+
+## Balise pour les liens
+Pour faire une balise lien en React on peut l'importer depuis le ```react-router-dom``` donc pour l'importer on fait cette commande : 
+```js
+import { Link } from 'react-router-dom';
+```
+Puis la syntaxe pour que le lien renvoie vers quelque chose on fait : 
+```jsx
+<Link to="/page2">Page 2</Link>
+```
+Donc le "to" sert a renvoyer vers un chemin qui part donc par rapport au lien web.
