@@ -1,6 +1,6 @@
-Code source pour problème au cas où.
+# Bienvenue dans la page Code !
 
-# Bienvenue
+![Image bienvenue dans la page code](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/logo/logo-wiki-code.png)
 
 ## 2 txt
 
