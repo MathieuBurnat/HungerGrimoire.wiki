@@ -92,4 +92,56 @@ function HelloOutput({ myvar }) {
 
 export default HelloOutput;
 ```
+## Exemple - hello interactif
+ hello card
+```jsx
+import { useState } from 'react';
+import HelloInput from './HelloInput';
+import HelloOutput from './HelloOutput';
 
+function HelloCard() {
+  const [name, setName] = useState('John');
+
+  return (
+    <>
+        <div class="h-80 mx-auto w-2/5 text-center
+                  bg-light-green outline outline-dark-green rounded-lg">
+          <HelloInput name={name} setName={setName}/>
+          <HelloOutput name={name} setName={setName}/>
+      </div>
+    </>
+  );
+}
+
+export default HelloCard;
+```
+hello input
+```jsx
+function HelloInput({ name, setName }) {
+  return (
+    <>
+      <label>
+        Enter your name here :
+        <input
+          value={name}
+          onChange={e => setName(e.target.value)}
+        />
+      </label>
+    </>
+  );
+}
+
+export default HelloInput;
+```
+hello output
+```jsx
+function HelloOutput({ name }) {
+  return (
+    <>
+      <p>Hello {name}</p>
+    </>
+  );
+}
+
+export default HelloOutput;
+```
