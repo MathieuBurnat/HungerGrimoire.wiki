@@ -2,7 +2,7 @@
 
 ![Image bienvenue dans la page code](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/logo/logo-wiki-code.png)
 
-#Router
+# Router
 
 ## Avant de commencer très important !!! 
 Faire ```npm install react-router-dom``` pour installer la dépendance qui permet d'utiliser le route.
