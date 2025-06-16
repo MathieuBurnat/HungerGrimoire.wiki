@@ -1,4 +1,4 @@
-# Bienvenue dans la page Code !
+# Bienvenue dans la page Documentation Technique!
 
 ![Image bienvenue dans la page code](https://raw.githubusercontent.com/MathieuBurnat/HungerGrimoire/main/media/logo/logo-wiki-code.png)
 
