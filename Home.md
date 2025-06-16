@@ -6,6 +6,6 @@
 
 - [Media](https://github.com/MathieuBurnat/HungerGrimoire/wiki/media)
 
-## Page Code
+## Page Documentation Technique
 
-- [Code](https://github.com/MathieuBurnat/HungerGrimoire/wiki/Code)
+- [Documentation Technique](https://github.com/MathieuBurnat/HungerGrimoire/wiki/Code)
