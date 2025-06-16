@@ -8,4 +8,4 @@
 
 ## Page Documentation Technique
 
-- [Documentation Technique](https://github.com/MathieuBurnat/HungerGrimoire/wiki/Code)
+- [Documentation Technique](https://github.com/MathieuBurnat/HungerGrimoire/wiki/Documentation-Technique)
